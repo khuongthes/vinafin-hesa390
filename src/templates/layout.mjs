@@ -276,6 +276,19 @@ export function renderLayout({
     </div>
   </footer>
 
+  <div class="scroll-fab no-print" id="scroll-fab" role="group" aria-label="Di chuyển nhanh trong trang" hidden>
+    <button type="button" class="scroll-fab-btn" id="scroll-top-btn" aria-label="Lên đầu trang" title="Lên đầu trang">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+    <button type="button" class="scroll-fab-btn" id="scroll-bottom-btn" aria-label="Xuống cuối trang" title="Xuống cuối trang">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </button>
+  </div>
+
   ${moduleScripts}
 </body>
 </html>

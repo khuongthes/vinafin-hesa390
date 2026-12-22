@@ -216,5 +216,60 @@ export function initNavbar() {
   updateLayout();
 }
 
-// Auto-initialize navigation on every page
+/**
+ * Floating quick scroll controls (top / bottom) with rAF throttling and reduced-motion support.
+ */
+export function initScrollControls() {
+  const wrap = document.getElementById('scroll-fab');
+  const topBtn = document.getElementById('scroll-top-btn');
+  const bottomBtn = document.getElementById('scroll-bottom-btn');
+  if (!wrap || !topBtn || !bottomBtn) return;
+
+  const getBehavior = () =>
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+
+  topBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: getBehavior() });
+  });
+
+  bottomBtn.addEventListener('click', () => {
+    const maxScroll = document.documentElement.scrollHeight;
+    window.scrollTo({ top: maxScroll, behavior: getBehavior() });
+  });
+
+  let ticking = false;
+  const syncState = () => {
+    ticking = false;
+    const docHeight = document.documentElement.scrollHeight;
+    const viewHeight = window.innerHeight;
+    const scrollable = docHeight > viewHeight + 120;
+
+    wrap.hidden = !scrollable;
+    if (!scrollable) return;
+
+    const y = window.scrollY || document.documentElement.scrollTop || 0;
+    const atTop = y <= 60;
+    const atBottom = y + viewHeight >= docHeight - 40;
+
+    topBtn.disabled = atTop;
+    bottomBtn.disabled = atBottom;
+  };
+
+  const onScrollOrResize = () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(syncState);
+    }
+  };
+
+  window.addEventListener('scroll', onScrollOrResize, { passive: true });
+  window.addEventListener('resize', onScrollOrResize, { passive: true });
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(onScrollOrResize).observe(document.body);
+  }
+  syncState();
+}
+
+// Auto-initialize navigation and scroll controls on every page
 initNavbar();
+initScrollControls();

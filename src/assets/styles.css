@@ -1551,6 +1551,47 @@ tbody tr:hover {
   color: var(--ink-muted);
 }
 
+.scroll-fab {
+  position: fixed;
+  inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  inset-inline-end: 0.9rem;
+  z-index: 45;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.scroll-fab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface-raised) 94%, transparent);
+  backdrop-filter: blur(8px);
+  color: var(--ink);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease, opacity 140ms ease, transform 120ms ease;
+}
+
+.scroll-fab-btn:hover:not(:disabled) {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #ffffff;
+}
+
+.scroll-fab-btn:active:not(:disabled) {
+  transform: scale(0.94);
+}
+
+.scroll-fab-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
 @media print {
   .site-header,
   .site-footer,
