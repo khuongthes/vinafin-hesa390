@@ -26,6 +26,10 @@ export function renderAdSlot(slotKey, label) {
     `;
   }
 
+  if (enabled && publisherId && !slotId) {
+    return '';
+  }
+
   return `
     <aside class="ad-slot" aria-label="Khu vực quảng cáo Google AdSense">
       <div>
@@ -145,7 +149,7 @@ export function renderLayout({
 
   const adsenseHeadTag =
     siteConfig.adsense.enabled && siteConfig.adsense.publisherId
-      ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${escapeHtml(siteConfig.adsense.publisherId)}" crossorigin="anonymous"></script>`
+      ? `<meta name="google-adsense-account" content="${escapeHtml(siteConfig.adsense.publisherId)}">\n  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${escapeHtml(siteConfig.adsense.publisherId)}" crossorigin="anonymous"></script>`
       : '';
 
   const baseSchema = {

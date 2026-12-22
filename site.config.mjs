@@ -20,8 +20,8 @@ export const siteConfig = {
   // Hệ thống sẽ tự động nhúng thẻ AdSense vào <head> và tự cập nhật file /ads.txt
   // =========================================================================
   adsense: {
-    enabled: false,
-    publisherId: '', // Ví dụ: 'ca-pub-1234567890123456'
+    enabled: true,
+    publisherId: 'ca-pub-6028757519566628',
     slots: {
       topBanner: '',
       inArticle: '',
