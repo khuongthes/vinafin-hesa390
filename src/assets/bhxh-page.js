@@ -42,7 +42,7 @@ if (form) {
   const monthOptions = (selected) => {
     let html = '';
     for (let m = 1; m <= 12; m++) {
-      html += `<option value="${m}"${m === selected ? ' selected' : ''}>Tháng ${m}</option>`;
+      html += `<option value="${m}"${m === selected ? ' selected' : ''}>Thg ${m}</option>`;
     }
     return html;
   };

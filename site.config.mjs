@@ -12,7 +12,7 @@ export const siteConfig = {
   contactEmail: 'contact@hesa390.cv',
   locale: 'vi_VN',
   lang: 'vi',
-  assetVersion: '20261222m2',
+  assetVersion: '20261222m3',
   googleSiteVerification: 'ytgN9mx4xMyb5S2DbmAynOPuOu25Z0bvxEWUkjt57iA',
 
   // =========================================================================
