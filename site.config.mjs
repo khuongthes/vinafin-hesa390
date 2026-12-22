@@ -90,12 +90,12 @@ export const siteConfig = {
     ],
     loan: [
       {
-        badge: 'Vay ưu đãi lãi suất',
-        title: 'So sánh gói vay mua nhà & tiêu dùng lãi suất ưu đãi từ 5,5%/năm',
-        description: 'Hạn mức linh hoạt đến 80% giá trị tài sản, hỗ trợ thẩm định hồ sơ nhanh.',
-        ctaText: 'Nhận bảng lãi suất mới nhất',
-        url: '/lien-he/?ref=affiliate-home-loan',
-        partnerNote: 'Ngân hàng đối tác uy tín',
+        badge: 'Vay online • VPBank',
+        title: 'Đăng ký vay trực tuyến VPBank — Duyệt hồ sơ nhanh 100% online',
+        description: 'Vay tiêu dùng không cần tài sản đảm bảo, thủ tục trực tuyến gọn nhẹ, hạn mức linh hoạt theo thu nhập thực tế.',
+        ctaText: 'Đăng ký vay VPBank',
+        url: 'https://go.isclix.com/deep_link/v6/7140581098470716719/6822308958202075636?sub4=oneatweb&url_enc=aHR0cHM6Ly92YXlvbmxpbmUudnBiYW5rLmNvbS52bi8%3D',
+        partnerNote: 'Đối tác VPBank • Đăng ký online miễn phí',
       },
       {
         badge: 'Thẻ tín dụng trả góp 0%',
