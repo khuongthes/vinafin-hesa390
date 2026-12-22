@@ -164,12 +164,17 @@ export function renderLayout({
     .map((src) => `<script type="module" src="${escapeHtml(src)}"></script>`)
     .join('\n  ');
 
+  const gscMetaTag = siteConfig.googleSiteVerification
+    ? `<meta name="google-site-verification" content="${escapeHtml(siteConfig.googleSiteVerification)}">`
+    : '';
+
   return `<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  ${gscMetaTag}
   <title>${escapeHtml(fullTitle)}</title>
   <meta name="description" content="${escapeHtml(description)}">
   ${noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robots" content="index, follow">'}

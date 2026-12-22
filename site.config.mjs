@@ -12,6 +12,7 @@ export const siteConfig = {
   contactEmail: 'contact@hesa390.cv',
   locale: 'vi_VN',
   lang: 'vi',
+  googleSiteVerification: 'ytgN9mx4xMyb5S2DbmAynOPuOu25Z0bvxEWUkjt57iA',
 
   // =========================================================================
   // KIẾM TIỀN TỰ ĐỘNG #1: GOOGLE ADSENSE
