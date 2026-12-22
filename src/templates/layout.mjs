@@ -164,8 +164,9 @@ export function renderLayout({
     .map((obj) => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`)
     .join('\n  ');
 
+  const vSuffix = siteConfig.assetVersion ? `?v=${encodeURIComponent(siteConfig.assetVersion)}` : '';
   const moduleScripts = ['/assets/core.js', ...scripts]
-    .map((src) => `<script type="module" src="${escapeHtml(src)}"></script>`)
+    .map((src) => `<script type="module" src="${escapeHtml(src)}${vSuffix}"></script>`)
     .join('\n  ');
 
   const gscMetaTag = siteConfig.googleSiteVerification
@@ -200,7 +201,7 @@ export function renderLayout({
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/styles.css${vSuffix}">
   ${adsenseHeadTag}
   ${ldScripts}
 </head>
