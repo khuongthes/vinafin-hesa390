@@ -1,0 +1,163 @@
+/**
+ * Cấu hình trung tâm cho website VinaFin (hesa390.cv).
+ * Khi cần đổi tên thương hiệu, gắn mã Google AdSense hoặc link Affiliate,
+ * bạn chỉ cần chỉnh sửa tại file này rồi chạy lại `npm run build` (hoặc push lên GitHub).
+ */
+export const siteConfig = {
+  siteName: 'VinaFin',
+  siteFullName: 'VinaFin — Công cụ Tài chính Cá nhân Việt Nam',
+  tagline: 'Tính lương Gross–Net, BHXH 1 lần, trợ cấp thất nghiệp, lãi vay, tiết kiệm và tỷ giá chuẩn xác theo quy định mới nhất.',
+  domain: 'hesa390.cv',
+  siteUrl: 'https://hesa390.cv',
+  contactEmail: 'contact@hesa390.cv',
+  locale: 'vi_VN',
+  lang: 'vi',
+
+  // =========================================================================
+  // KIẾM TIỀN TỰ ĐỘNG #1: GOOGLE ADSENSE
+  // Sau khi được duyệt Google AdSense, điền Publisher ID của bạn vào đây.
+  // Hệ thống sẽ tự động nhúng thẻ AdSense vào <head> và tự cập nhật file /ads.txt
+  // =========================================================================
+  adsense: {
+    enabled: false,
+    publisherId: '', // Ví dụ: 'ca-pub-1234567890123456'
+    slots: {
+      topBanner: '',
+      inArticle: '',
+      sidebar: '',
+    },
+  },
+
+  // =========================================================================
+  // KIẾM TIỀN TỰ ĐỘNG #2: AFFILIATE TÀI CHÍNH (Accesstrade, MasOffer, Ecomobi...)
+  // Thay trường `url` bằng link affiliate của bạn cho từng nhóm công cụ.
+  // =========================================================================
+  affiliates: {
+    salary: [
+      {
+        badge: 'Thẻ tín dụng hoàn tiền',
+        title: 'Mở thẻ tín dụng hoàn tiền đến 5–10% chi tiêu hằng tháng',
+        description: 'Miễn phí thường niên năm đầu, duyệt online 100% trong 5 phút bằng CCCD gắn chip.',
+        ctaText: 'Xem ưu đãi mở thẻ',
+        url: '/lien-he/?ref=affiliate-credit-card',
+        partnerNote: 'Đối tác tài chính • Miễn phí tư vấn',
+      },
+      {
+        badge: 'Tài khoản nhận lương',
+        title: 'Tài khoản ngân hàng số miễn phí chuyển khoản trọn đời',
+        description: 'Nhận thưởng tiền mặt khi mở mới và thiết lập nhận lương hằng tháng.',
+        ctaText: 'Khám phá ưu đãi',
+        url: '/lien-he/?ref=affiliate-payroll-bank',
+        partnerNote: 'Mở online eKYC trong 3 phút',
+      },
+    ],
+    bhxh: [
+      {
+        badge: 'Tiết kiệm sinh lời',
+        title: 'Gửi tiết kiệm online bảo toàn khoản tiền nhận BHXH một lần',
+        description: 'Kỳ hạn linh hoạt 1–36 tháng, cộng thêm lãi suất ưu đãi khi mở sổ trực tuyến.',
+        ctaText: 'So sánh lãi suất gửi',
+        url: '/tinh-lai-tiet-kiem/',
+        partnerNote: 'Tính nhanh tiền lãi trước khi gửi',
+      },
+      {
+        badge: 'Bảo vệ & Tích lũy',
+        title: 'Lập quỹ dự phòng cá nhân với chứng chỉ quỹ mở định kỳ',
+        description: 'Phân bổ khoản tiền nhận một lần vào các quỹ trái phiếu/cổ phiếu an toàn dài hạn.',
+        ctaText: 'Tìm hiểu giải pháp',
+        url: '/lien-he/?ref=affiliate-bhxh-invest',
+        partnerNote: 'Đa dạng hóa tài sản cá nhân',
+      },
+    ],
+    unemployment: [
+      {
+        badge: 'Tài khoản nhận trợ cấp',
+        title: 'Mở tài khoản ngân hàng số miễn phí nhận tiền trợ cấp thất nghiệp',
+        description: 'Không phí duy trì, nhận thông báo biến động số dư miễn phí qua ứng dụng.',
+        ctaText: 'Xem ưu đãi mở mới',
+        url: '/lien-he/?ref=affiliate-bhtn-bank',
+        partnerNote: 'Mở online 100% bằng CCCD',
+      },
+      {
+        badge: 'Quản lý chi tiêu',
+        title: 'Tối ưu ngân sách chuyển việc & tính lương cho công việc mới',
+        description: 'Dùng công cụ quy đổi Gross ↔ Net 2026–2027 để đàm phán mức đãi ngộ tốt hơn.',
+        ctaText: 'Tính lương Gross–Net',
+        url: '/tinh-luong-gross-net/',
+        partnerNote: 'Công cụ miễn phí VinaFin',
+      },
+    ],
+    loan: [
+      {
+        badge: 'Vay ưu đãi lãi suất',
+        title: 'So sánh gói vay mua nhà & tiêu dùng lãi suất ưu đãi từ 5,5%/năm',
+        description: 'Hạn mức linh hoạt đến 80% giá trị tài sản, hỗ trợ thẩm định hồ sơ nhanh.',
+        ctaText: 'Nhận bảng lãi suất mới nhất',
+        url: '/lien-he/?ref=affiliate-home-loan',
+        partnerNote: 'Ngân hàng đối tác uy tín',
+      },
+      {
+        badge: 'Thẻ tín dụng trả góp 0%',
+        title: 'Chuyển đổi trả góp 0% lãi suất kỳ hạn 3–12 tháng',
+        description: 'Giảm áp lực chi trả cho các khoản mua sắm giá trị lớn mà không mất lãi.',
+        ctaText: 'Đăng ký trực tuyến',
+        url: '/lien-he/?ref=affiliate-installment-card',
+        partnerNote: 'Duyệt nhanh không cần gặp mặt',
+      },
+    ],
+    savings: [
+      {
+        badge: 'Tiết kiệm online lãi cao',
+        title: 'Gửi tiết kiệm trực tuyến cộng thêm đến +0,5%/năm so với tại quầy',
+        description: 'Kỳ hạn linh hoạt từ 1–36 tháng, bảo hiểm tiền gửi theo quy định pháp luật.',
+        ctaText: 'Xem ngân hàng lãi cao',
+        url: '/lien-he/?ref=affiliate-online-savings',
+        partnerNote: 'Gửi rút 24/7 trên ứng dụng',
+      },
+      {
+        badge: 'Tích lũy & Chứng chỉ quỹ',
+        title: 'Đầu tư chứng chỉ quỹ mở định kỳ từ 100.000đ/tháng',
+        description: 'Tận dụng sức mạnh lãi kép dài hạn với danh mục đa dạng do chuyên gia quản lý.',
+        ctaText: 'Tìm hiểu tích lũy',
+        url: '/lien-he/?ref=affiliate-fund',
+        partnerNote: 'Đa dạng hóa danh mục cá nhân',
+      },
+    ],
+    currency: [
+      {
+        badge: 'Thẻ thanh toán quốc tế',
+        title: 'Thẻ đa tiền tệ phí chuyển đổi ngoại tệ thấp chỉ từ 0% – 1,1%',
+        description: 'Tiết kiệm đáng kể khi mua sắm quốc tế, du lịch hoặc thanh toán dịch vụ nước ngoài.',
+        ctaText: 'Xem chi tiết thẻ',
+        url: '/lien-he/?ref=affiliate-fx-card',
+        partnerNote: 'Hỗ trợ Visa / Mastercard',
+      },
+      {
+        badge: 'Chuyển tiền quốc tế',
+        title: 'Chuyển tiền & nhận thanh toán Freelance quốc tế tỷ giá sát thị trường',
+        description: 'Phí minh bạch, rút tiền về tài khoản ngân hàng Việt Nam nhanh chóng.',
+        ctaText: 'So sánh phí chuyển tiền',
+        url: '/lien-he/?ref=affiliate-remittance',
+        partnerNote: 'Hỗ trợ USD, EUR, GBP, AUD',
+      },
+    ],
+  },
+
+  // Điều hướng chính của website (tự thích ứng co gọn thành popover khi màn hình nhỏ)
+  navigation: [
+    { href: '/', label: 'Trang chủ' },
+    { href: '/tinh-luong-gross-net/', label: 'Gross–Net' },
+    { href: '/tinh-bhxh-mot-lan/', label: 'BHXH 1 lần' },
+    { href: '/tinh-tro-cap-that-nghiep/', label: 'Thất nghiệp' },
+    { href: '/tinh-lai-vay/', label: 'Lãi vay' },
+    { href: '/tinh-lai-tiet-kiem/', label: 'Tiết kiệm' },
+    { href: '/ty-gia-ngoai-te/', label: 'Tỷ giá' },
+  ],
+
+  legalLinks: [
+    { href: '/gioi-thieu/', label: 'Giới thiệu' },
+    { href: '/chinh-sach-bao-mat/', label: 'Chính sách bảo mật' },
+    { href: '/dieu-khoan/', label: 'Điều khoản sử dụng' },
+    { href: '/lien-he/', label: 'Liên hệ' },
+  ],
+};
